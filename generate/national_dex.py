@@ -1027,9 +1027,9 @@ class NationalDex(int, Enum):
     IRON_CROWN = auto()
     TERAPAGOS = auto()
     PECHARUNT = auto()
+    MISSINGNO = auto()
 
-
-NATIONAL_DEX_MAX = 1025
+NATIONAL_DEX_MAX = 1026
 
 
 # fmt: off
