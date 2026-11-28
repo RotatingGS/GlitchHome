@@ -26,7 +26,6 @@ OpenHome is only intended to be used for fun. Pokémon modified by OpenHome are 
 
 The OpenHome developers do not endorse piracy. There are online guides available with instructions on how to dump save files and ROMs of games from physically owned cartridges.
 
-**While we do our best to avoid glitches, it's always a good idea to back up your save files in case of a save corruption error.**
 
 ## Screenshots
 
