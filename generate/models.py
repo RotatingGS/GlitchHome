@@ -28,6 +28,7 @@ class PokemonType(str, Enum):
     DARK = "Dark"
     STEEL = "Steel"
     FAIRY = "Fairy"
+    BIRD = "Flying"
 
 
 class EggGroup(str, Enum):
@@ -46,7 +47,7 @@ class EggGroup(str, Enum):
     DITTO = "Ditto"
     DRAGON = "Dragon"
     UNDISCOVERED = "Undiscovered"
-
+    BIRD = "Undiscovered"
 
 class GenderRatio(str, Enum):
     GENDERLESS = "Genderless"
